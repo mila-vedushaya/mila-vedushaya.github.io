@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мила Загороднева — ведущая мероприятий в Москве</title>
+<meta name="description" content="Ведущая свадеб, корпоративов, юбилеев и дней рождения в Москве. 3 года опыта, 40+ мероприятий, 5000+ гостей. Мила Загороднева.">
+<meta property="og:title" content="Мила Загороднева — ведущая мероприятий">
+<meta property="og:description" content="Проведу мероприятие, которое запомнится надолго ❤️ Свадьбы, корпоративы, юбилеи. Москва.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e3121b'/><text x='50' y='72' font-size='62' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' fill='white'>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-cut.webp">
+<style>
+:root{
+  --bg:#0b0b0b; --bg2:#121212; --line:#2a1414; --red:#e3121b; --red2:#9e0d13;
+  --text:#f3efe9; --mute:#a59f98;
+  --display:'Sofia Sans Extra Condensed','Arial Narrow',Impact,sans-serif; --body:'Inter',system-ui,sans-serif; --label:'Inter',system-ui,sans-serif; --script:'Great Vibes',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.red{color:var(--red)}
+.caps{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.small{font-size:12px}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s}
+.top.solid{background:rgba(11,11,11,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.top .brand{font-family:var(--label);font-size:13px;letter-spacing:.12em;line-height:1.3;text-transform:uppercase}
+.top nav{display:flex;gap:26px;font-size:13px;color:var(--mute)}
+.top nav a:hover{color:var(--text)}
+.top .live{display:flex;align-items:center;gap:8px;font-family:var(--label);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.top .live .short{display:none}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(227,18,27,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(227,18,27,0)}100%{box-shadow:0 0 0 0 rgba(227,18,27,0)}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;padding-top:64px;overflow:hidden;isolation:isolate;
+  background:radial-gradient(120% 80% at 50% 0%,#2a0507 0%,#0b0b0b 60%)}
+.spot{position:absolute;inset:0;z-index:3;pointer-events:none;
+  background:radial-gradient(380px circle at var(--x,60%) var(--y,35%),rgba(255,235,210,.10),transparent 60%)}
+.mega{position:absolute;left:50%;top:76px;transform:translateX(-50%);z-index:0;white-space:nowrap;
+  font-family:var(--display);font-weight:900;font-size:min(29vw,50vh);line-height:.78;letter-spacing:.005em;
+  color:#c8111a;background:linear-gradient(180deg,#ef1b24 0%,#b00e16 70%,#7c0a10 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;user-select:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(11,11,11,.85) 70%,var(--bg))}
+.hero-photo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(88vh,900px);z-index:1;pointer-events:none}
+.hero-photo img{height:100%;width:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr minmax(260px,1fr) 300px;align-items:end;gap:20px;min-height:calc(100vh - 64px)}
+.hero-left{grid-column:1;padding-bottom:11vh}
+.hello{font-family:var(--script);font-size:54px;color:var(--text);line-height:1;transform:rotate(-5deg);margin-bottom:-4px;position:relative;z-index:1}
+.name{font-family:var(--display);font-weight:800;font-size:clamp(64px,7.4vw,118px);line-height:.86;text-transform:uppercase;letter-spacing:.005em}
+.role{font-family:var(--display);font-weight:700;color:var(--red);text-transform:uppercase;font-size:26px;letter-spacing:.02em;margin:18px 0 14px;line-height:1.05}
+.lead{color:var(--mute);max-width:360px;font-size:15px}
+.btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:40px;font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:14px;transition:.25s}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#ff2630;transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(227,18,27,.6)}
+.btn-ghost{border:1px solid #3a3a3a}
+.btn-ghost:hover{border-color:var(--red);color:var(--red)}
+.hero-right{grid-column:3;padding-bottom:11vh;display:flex;flex-direction:column;gap:0}
+.claim{display:flex;gap:14px;align-items:center;margin-bottom:auto;padding-top:28vh;font-size:14px;color:var(--mute)}
+.claim .star{flex:0 0 46px;height:46px;border:1px solid #3a3a3a;border-radius:50%;display:grid;place-items:center;color:var(--text)}
+.stat{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.stat b{font-family:var(--display);font-weight:800;color:var(--red);font-size:42px;line-height:1;min-width:110px}
+.stat span{font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute);line-height:1.35}
+
+/* ticker */
+.ticker{background:var(--red);color:#fff;overflow:hidden;border-block:1px solid #ff3b42;transform:rotate(-1.2deg);margin:-14px -20px 0;position:relative;z-index:5}
+.ticker-track{display:flex;width:max-content;animation:tick 28s linear infinite}
+.ticker span{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:32px;letter-spacing:.03em;padding:10px 0;white-space:nowrap}
+.ticker i{font-style:normal;margin:0 26px;opacity:.75}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.head{display:flex;align-items:center;gap:24px;margin-bottom:46px}
+.head h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.4vw,42px);letter-spacing:.02em;line-height:1.05;white-space:nowrap}
+.head .rule{flex:1;height:1px;background:#2b2b2b}
+.head .more{font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.12em;color:var(--mute);white-space:nowrap}
+
+/* events */
+.events{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ev{position:relative}
+.ev .ph{aspect-ratio:4/5;overflow:hidden;border:1px solid #232323;border-radius:4px}
+.ev img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:grayscale(.35) brightness(.85)}
+.ev:hover img{transform:scale(1.06);filter:none}
+.ev .cap{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;margin-top:16px}
+.ev .num{font-family:var(--display);font-weight:700;font-size:44px!important;color:var(--red);font-size:34px;line-height:1}
+.ev h3{font-family:var(--label);font-weight:500;text-transform:uppercase;font-size:17px;letter-spacing:.04em;line-height:1.1}
+.ev p{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.ev .arr{color:var(--mute);transition:.3s;font-size:22px}
+.ev:hover .arr{color:var(--red);transform:translateX(6px)}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--line)}
+.why > div{padding:40px 34px;border-right:1px solid var(--line);position:relative;overflow:hidden}
+.why > div:last-child{border-right:0}
+.why .ic{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);margin-bottom:26px;font-size:20px}
+.why h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;margin-bottom:10px}
+.why p{color:var(--mute);font-size:15px}
+.why > div::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red);transition:width .5s}
+.why > div:hover::after{width:100%}
+.origin{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center;margin-top:90px}
+.origin .frame{position:relative}
+.origin .frame img{border-radius:4px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.origin .frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--red);border-radius:4px;z-index:-1}
+.origin h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,3vw,40px);line-height:1.08;margin-bottom:20px}
+.origin p{color:var(--mute);margin-bottom:14px;max-width:540px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tag{border:1px solid #333;border-radius:4px;padding:7px 12px;font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.08em;color:#d8d2cb}
+
+/* cases */
+.cases-sec{background:linear-gradient(180deg,var(--bg),#100607 50%,var(--bg))}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.case{border:1px solid #2b2b2b;border-radius:6px;padding:36px;background:var(--bg2);position:relative}
+.case.hot{background:linear-gradient(160deg,#2a0507,#140405);border-color:#5a0b0f}
+.case .lbl{font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.14em;color:var(--red);margin-bottom:8px}
+.case h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;margin-bottom:22px}
+.row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 0;border-top:1px solid #262626;font-size:15px}
+.row b{font-family:var(--label);font-weight:500;text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute);padding-top:3px}
+.case .time{position:absolute;top:30px;right:30px;font-family:var(--label);font-size:13px;letter-spacing:.1em;color:#fff;background:var(--red);padding:5px 10px;border-radius:3px}
+
+/* process + quote */
+.pq{display:grid;grid-template-columns:1.4fr 1fr;border:1px solid var(--line)}
+.process{padding:46px 40px}
+.process h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,36px);margin-bottom:30px}
+.step{display:grid;grid-template-columns:46px 52px 1fr;gap:16px;align-items:start;position:relative;padding-bottom:26px}
+.step:not(:last-child)::before{content:"";position:absolute;left:88px;top:52px;bottom:0;width:1px;background:var(--red2)}
+.step .n{font-family:var(--display);font-weight:700;color:var(--red);font-size:26px;line-height:52px}
+.step .circ{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;font-size:20px;position:relative;background:var(--bg)}
+.step h4{font-family:var(--label);font-weight:500;text-transform:uppercase;color:var(--red);font-size:16px;letter-spacing:.06em;margin-top:6px}
+.step p{color:var(--mute);font-size:14px;margin-top:2px}
+.quote{background:linear-gradient(150deg,var(--red2),#5c070b);padding:50px 40px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.quote .q{font-family:var(--display);font-size:110px;line-height:.7;color:#ff5b61;height:60px}
+.quote blockquote{font-size:24px;line-height:1.35;font-weight:500;margin:26px 0}
+.quote .sign{font-family:var(--script);font-size:52px;transform:rotate(-6deg);transform-origin:left;margin-top:auto}
+.quote .sign small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;transform:rotate(6deg);opacity:.8;margin-top:12px}
+.quote .bgmic{position:absolute;right:-60px;bottom:-40px;font-size:260px;opacity:.07;transform:rotate(-20deg)}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rv{border:1px solid #262626;border-radius:6px;padding:30px;background:var(--bg2);display:flex;flex-direction:column;gap:18px;transition:.3s}
+.rv:hover{border-color:var(--red2);transform:translateY(-4px)}
+.rv p{font-size:15px;color:#d9d3cc}
+.rv .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute)}
+.rv .heart{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-size:15px;flex:0 0 34px}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid #333;border-radius:40px;padding:8px 16px;font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute)}
+.badge b{color:var(--text);font-size:15px}
+
+/* gallery */
+.gal{columns:3 280px;column-gap:16px}
+.gal figure{break-inside:avoid;margin-bottom:16px;overflow:hidden;border-radius:4px;position:relative}
+.gal img{width:100%;transition:transform .8s,filter .5s;filter:saturate(.9)}
+.gal figure:hover img{transform:scale(1.04);filter:saturate(1.1)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;font-family:var(--label);text-transform:uppercase;font-size:11px;letter-spacing:.12em;background:rgba(0,0,0,.6);padding:5px 9px;border-radius:3px}
+
+/* price */
+.price{display:grid;grid-template-columns:1fr 1.4fr;gap:50px;align-items:start}
+.price .big{font-family:var(--display);font-weight:800;font-size:clamp(56px,7vw,96px);line-height:.95;text-transform:uppercase}
+.price .big small{display:block;font-size:18px;color:var(--mute);letter-spacing:.12em;margin-top:12px}
+.plist{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.plist div{padding:20px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline}
+.plist div:nth-child(odd){padding-right:24px}
+.plist i{font-style:normal;color:var(--red);font-family:var(--display)}
+
+/* contact */
+.contact{border-top:1px solid var(--line);padding:100px 0 50px;position:relative;overflow:hidden}
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.contact h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(44px,6vw,84px);line-height:.95}
+.contact .sub{color:var(--mute);margin:20px 0 30px;max-width:420px}
+.clist a{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);transition:.25s}
+.clist a:first-child{border-top:1px solid var(--line)}
+.clist .ci{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red)}
+.clist b{display:block;font-weight:600;font-size:17px}
+.clist span{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.1em;font-family:var(--label)}
+.clist .go{color:var(--mute);transition:.25s}
+.clist a:hover .go{color:var(--red);transform:translateX(6px)}
+.clist a:hover b{color:var(--red)}
+footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#6d6863;font-size:12px;padding-top:70px;font-family:var(--label);text-transform:uppercase;letter-spacing:.1em}
+.ghost{position:absolute;right:-30px;bottom:-40px;font-family:var(--display);font-weight:700;font-size:clamp(120px,18vw,260px);color:transparent;-webkit-text-stroke:1px #2a1416;line-height:1;pointer-events:none;user-select:none}
+
+/* reveal */
+.rv-in{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv-in.on{opacity:1;transform:none}
+
+/* mobile */
+.burger{display:none}
+@media (max-width:1020px){
+  .top nav{display:none}
+  .hero{min-height:auto;display:flex;flex-direction:column}
+  .mega{top:84px;font-size:29vw}
+  .hero-photo{position:relative;left:auto;transform:none;order:0;height:auto;width:min(64vw,440px);margin:calc(64px + 9vw) auto 0}
+  .hero-photo img{width:100%;height:auto}
+  .hero-photo::after{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:35%;background:linear-gradient(180deg,transparent,var(--bg) 85%)}
+  .hero::after{display:none}
+  .hero-grid{display:block;min-height:0;margin-top:-90px}
+  .hero-left{padding-bottom:28px}
+  .hero-right{padding-bottom:40px;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+  .claim{display:none}
+  .stat{grid-template-columns:1fr;gap:4px;padding:14px 0}
+  .stat:last-child{border-bottom:0!important}
+  .stat b{min-width:0}
+  .events{grid-template-columns:repeat(4,minmax(240px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -28px;padding:0 28px 10px;scrollbar-width:none}
+  .events::-webkit-scrollbar{display:none}
+  .ev{scroll-snap-align:start}
+  .why{grid-template-columns:1fr}
+  .why > div{border-right:0;border-bottom:1px solid var(--line)}
+  .why > div:last-child{border-bottom:0}
+  .origin,.cases,.pq,.price,.cgrid{grid-template-columns:1fr}
+  .origin{gap:40px;margin-top:60px}
+  .origin .frame::before{inset:10px -8px -10px 8px}
+  .reviews{grid-template-columns:repeat(6,minmax(280px,82vw));overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -28px;padding:0 28px 10px;scrollbar-width:none}
+  .reviews::-webkit-scrollbar{display:none}
+  .rv{scroll-snap-align:start}
+  .head{flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .head h2{white-space:normal}
+  .head .rule,.head .more{display:none}
+  section{padding:72px 0}
+  .contact{padding:72px 0 40px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .top .wrap{height:56px}
+  .top .brand{font-size:11px}
+  .top .live{font-size:10px;letter-spacing:.08em}
+  .hero-photo{width:54vw;margin-top:calc(56px + 8vw)}
+  .mega{top:70px}
+  .hero-grid{margin-top:-110px}
+  .top .live .full{display:none}
+  .top .live .short{display:inline}
+  .hello{font-size:44px}
+  .name{font-size:19vw}
+  .role{font-size:22px}
+  .btns .btn{flex:1;justify-content:center;padding:15px 14px}
+  .stat b{font-size:38px}
+  .events,.reviews{margin:0 -18px;padding:0 18px 10px}
+  .gal{columns:2;column-gap:8px}
+  .gal figure{margin-bottom:8px}
+  .plist{grid-template-columns:1fr}
+  .plist div:nth-child(odd){padding-right:0}
+  .row{grid-template-columns:1fr;gap:4px}
+  .case{padding:24px}
+  .case h3{font-size:30px}
+  .case .time{position:static;display:inline-block;margin-bottom:12px}
+  .process,.quote{padding:30px 20px}
+  .step{grid-template-columns:34px 44px 1fr;gap:12px}
+  .step .circ{width:44px;height:44px;font-size:17px}
+  .step .n{line-height:44px}
+  .step:not(:last-child)::before{left:68px;top:44px}
+  .why > div{padding:30px 22px}
+  .ticker span{font-size:24px}
+  .clist b{font-size:15px}
+  .contact h2{font-size:16vw}
+  footer{flex-direction:column;gap:6px;padding-top:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv-in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" class="brand">Мила Загороднева<br><span class="red">ведущая · Москва</span></a>
+    <nav>
+      <a href="#events">Форматы</a>
+      <a href="#why">Почему я</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#price">Стоимость</a>
+    </nav>
+    <a href="#contact" class="live"><i class="dot"></i><span class="full">Открыта запись на даты</span><span class="short">Записаться</span></a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero" style="padding-bottom:0">
+  <div class="mega" aria-hidden="true">ВЕДУЩАЯ</div>
+  <div class="spot"></div>
+  <div class="hero-photo"><img src="img/hero-cut.webp" alt="Мила Загороднева — ведущая мероприятий, в красном пиджаке" fetchpriority="high"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-left">
+      <div class="hello">Привет, я</div>
+      <h1 class="name">Мила<br>Загороднева</h1>
+      <div class="role">Ведущая свадеб,<br>корпоративов и юбилеев</div>
+      <p class="lead">Голос вашего события. Энергия, управление, результат. Проведу мероприятие, которое запомнится надолго&nbsp;❤️</p>
+      <div class="btns">
+        <a class="btn btn-red" href="https://t.me/Mi1ania" target="_blank" rel="noopener">Забронировать дату →</a>
+        <a class="btn btn-ghost" href="#events">Смотреть работы</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="claim"><div class="star">✦</div><div>Бывший организатор.<br>Вижу ваш праздник<br>целиком — не только сцену.</div></div>
+      <div class="stat"><b data-count="3" data-suf="+">3+</b><span>года<br>в ивентах</span></div>
+      <div class="stat"><b data-count="40" data-suf="+">40+</b><span>проведённых<br>мероприятий</span></div>
+      <div class="stat"><b data-count="5000" data-suf="+">5000+</b><span>гостей<br>в общем охвате</span></div>
+      <div class="stat" style="border-bottom:1px solid var(--line)"><b>5.0</b><span>рейтинг<br>на Авито</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Свадьбы<i>✦</i>Корпоративы<i>✦</i>Юбилеи<i>✦</i>Дни рождения<i>✦</i>Новый год<i>✦</i>Выпускные<i>✦</i>Девичники<i>✦</i>Предложение руки и сердца<i>✦</i>Гендер-пати<i>✦</i></span>
+    <span>Свадьбы<i>✦</i>Корпоративы<i>✦</i>Юбилеи<i>✦</i>Дни рождения<i>✦</i>Новый год<i>✦</i>Выпускные<i>✦</i>Девичники<i>✦</i>Предложение руки и сердца<i>✦</i>Гендер-пати<i>✦</i></span>
+  </div>
+</div>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="wrap">
+    <div class="head rv-in"><h2>Что я веду</h2><div class="rule"></div><a class="more" href="#gallery">Все фото →</a></div>
+    <div class="events">
+      <a class="ev rv-in" href="#contact"><div class="ph"><img src="img/wedding.jpg" alt="Свадьба с бенгальскими огнями" loading="lazy" style="object-position:30% 50%"></div>
+        <div class="cap"><span class="num">01</span><div><h3>Свадьбы</h3><p>от камерных до 300+ гостей</p></div><span class="arr">→</span></div></a>
+      <a class="ev rv-in" href="#contact"><div class="ph"><img src="img/formula.jpg" alt="Мила на корпоративе Т-Банка" loading="lazy" style="object-position:60% 30%"></div>
+        <div class="cap"><span class="num">02</span><div><h3>Корпоративы</h3><p>награждения, тимбилдинги</p></div><span class="arr">→</span></div></a>
+      <a class="ev rv-in" href="#contact"><div class="ph"><img src="img/newyear.jpg" alt="Новогодний вечер с Дедом Морозом" loading="lazy" style="object-position:42% 50%"></div>
+        <div class="cap"><span class="num">03</span><div><h3>Новый год</h3><p>ёлки и праздничные вечера</p></div><span class="arr">→</span></div></a>
+      <a class="ev rv-in" href="#contact"><div class="ph"><img src="img/dance.jpg" alt="Гости танцуют на празднике" loading="lazy" style="object-position:70% 50%"></div>
+        <div class="cap"><span class="num">04</span><div><h3>Юбилеи и ДР</h3><p>вечеринки, девичники</p></div><span class="arr">→</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv-in"><h2>Почему выбирают меня</h2><div class="rule"></div></div>
+    <div class="why rv-in">
+      <div><div class="ic">◷</div><h3>Экономлю ваше время</h3><p>Точно знаю, какая информация нужна организатору до и во время шоу. Вам не придётся объяснять очевидное.</p></div>
+      <div><div class="ic">◈</div><h3>Я предсказуема</h3><p>Знаю все «боли» организатора и работаю на опережение. Никаких неожиданных запросов со сцены — только проактивная помощь.</p></div>
+      <div><div class="ic">✦</div><h3>Я — ваша опора</h3><p>Чётко держу тайминг и внимание зала, будь то друзья жениха или совет директоров. Цели вечера — достигнуты.</p></div>
+    </div>
+
+    <div class="origin">
+      <div class="frame rv-in"><img src="img/office.jpg" alt="Мила готовит сценарий мероприятия" loading="lazy" style="object-position:60% 50%"></div>
+      <div class="rv-in">
+        <div class="caps red small" style="margin-bottom:12px">Моя суперсила</div>
+        <h3>Я была организатором. Поэтому вижу картину целиком</h3>
+        <p>3 года я организовывала и вела мероприятия в крупной IT-компании: ежемесячные онлайн-встречи, годовые награждения, квизы, «Открытые микрофоны».</p>
+        <p>Ведущая — это не вторая профессия. Это главное преимущество работы со мной: я думаю как организатор и отвечаю за результат, а не просто читаю сценарий.</p>
+        <div class="tags"><span class="tag">Своя аппаратура</span><span class="tag">Работаю с юрлицами и ИП</span><span class="tag">Срочные заказы</span><span class="tag">До 300+ гостей</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section id="cases" class="cases-sec">
+  <div class="wrap">
+    <div class="head rv-in"><h2>Когда что-то идёт не по плану</h2><div class="rule"></div><span class="more">— моя работа только начинается</span></div>
+    <div class="cases">
+      <article class="case rv-in">
+        <span class="time">10 минут до старта</span>
+        <div class="lbl">Кейс 01</div>
+        <h3>Подстава подрядчика</h3>
+        <div class="row"><b>Событие</b><span>Годовое награждение сотрудников. Гости — руководство и коллеги из регионов.</span></div>
+        <div class="row"><b>Кризис</b><span>За 10 минут до начала ведущий отменил выступление. Перенос невозможен.</span></div>
+        <div class="row"><b>Решение</b><span>Взяла роль ведущей на себя. За 10 минут освоила сценарий, тайминг и презентацию.</span></div>
+        <div class="row"><b>Итог</b><span>Награждение прошло в запланированном режиме — без задержек и оговорок.</span></div>
+      </article>
+      <article class="case hot rv-in">
+        <div class="lbl">Кейс 02</div>
+        <h3>Сложная аудитория</h3>
+        <div class="row"><b>План</b><span>Энергичный сценарий для активной аудитории.</span></div>
+        <div class="row"><b>Реальность</b><span>Скованные и уставшие гости. Шаблон только ухудшил бы ситуацию.</span></div>
+        <div class="row"><b>Действия</b><span>Отказалась от шаблона, включила «План Б» с заготовленными инструментами, сместила фокус с «веселья» на комфортное общение.</span></div>
+        <div class="row"><b>Итог</b><span>Атмосфера безопасного общения — и зал раскрылся.</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS + QUOTE -->
+<section style="padding-top:40px">
+  <div class="wrap">
+    <div class="pq rv-in">
+      <div class="process">
+        <h2>Как мы работаем</h2>
+        <div class="step"><span class="n">01</span><span class="circ">☕</span><div><h4>Знакомство</h4><p>Созвон или встреча: формат, гости, настроение, ваши «нельзя».</p></div></div>
+        <div class="step"><span class="n">02</span><span class="circ">✎</span><div><h4>Сценарий</h4><p>Пишу программу под вашу компанию, а не из шаблона.</p></div></div>
+        <div class="step"><span class="n">03</span><span class="circ">⏱</span><div><h4>Тайминг</h4><p>Сверяюсь с площадкой, фото, диджеем и кейтерингом.</p></div></div>
+        <div class="step"><span class="n">04</span><span class="circ">🎤</span><div><h4>Ваш вечер</h4><p>Веду, держу ритм, решаю форс-мажоры незаметно для гостей.</p></div></div>
+        <div class="step"><span class="n">05</span><span class="circ">❤</span><div><h4>После</h4><p>Вы получаете эмоции и воспоминания. Я — ваш отзыв.</p></div></div>
+      </div>
+      <div class="quote">
+        <div class="q">“</div>
+        <blockquote>Я не просто ведущая. Я стратег, который видит истинное состояние зала и берёт ответственность за результат.</blockquote>
+        <div class="sign">Мила<small>Давайте сделаем что-то незабываемое</small></div>
+        <div class="bgmic" aria-hidden="true">🎤</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="head rv-in"><h2>Мне доверяют</h2><div class="rule"></div><span class="badge"><b>5.0</b> ★★★★★ на Авито</span></div>
+    <div class="reviews">
+      <div class="rv rv-in"><p>«Очень драйвовая — и это „заразительно“ для команды. Берёт на себя ответственность и разруливает в моменте любые вопросы. Комфортный и надёжный партнёр».</p><div class="who"><span class="heart">❤</span>Руководитель управления</div></div>
+      <div class="rv rv-in"><p>«Быстро реагирует на запросы и всегда готова помочь, часто предлагает свежие идеи. В работе сохраняет позитивный настрой и доброжелательное отношение».</p><div class="who"><span class="heart">❤</span>Руководитель направления</div></div>
+      <div class="rv rv-in"><p>«Всегда отзывчива, вовлечена и заинтересована в решении вопроса. Чувствуется, что ты находишься в том месте, где получаешь кайф от работы».</p><div class="who"><span class="heart">❤</span>Руководитель сектора</div></div>
+      <div class="rv rv-in"><p>«Спасибо тебе огромное ещё раз! Всё прошло замечательно, отзывы супер. Айтишники респектуют!»</p><div class="who"><span class="heart">❤</span>Руководитель разработки</div></div>
+      <div class="rv rv-in"><p>«Огромное спасибо за организацию интересных активностей для нашей команды в лофте! Это помогло нам сблизиться и зарядиться позитивной энергией».</p><div class="who"><span class="heart">❤</span>IT Teamlead</div></div>
+      <div class="rv rv-in"><p>«Умница! Круто подготовила квиз для бухгалтеров и была отличным ведущим!»</p><div class="who"><span class="heart">❤</span>Награждение от руководства</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv-in"><h2>Закулисье</h2><div class="rule"></div></div>
+    <div class="gal">
+      <figure class="rv-in"><img src="img/wedding.jpg" alt="Свадьба" loading="lazy"><figcaption>Свадьба</figcaption></figure>
+      <figure class="rv-in"><img src="img/formula.jpg" alt="Мила на корпоративе" loading="lazy"><figcaption>Корпоратив</figcaption></figure>
+      <figure class="rv-in"><img src="img/toast.jpg" alt="Тост на свадьбе" loading="lazy"><figcaption>Тост</figcaption></figure>
+      <figure class="rv-in"><img src="img/library.jpg" alt="Портрет Милы" loading="lazy"><figcaption>Мила</figcaption></figure>
+      <figure class="rv-in"><img src="img/team.jpg" alt="Свадебная фотосессия с гостями" loading="lazy"><figcaption>Свадьба</figcaption></figure>
+      <figure class="rv-in"><img src="img/newyear.jpg" alt="Новый год" loading="lazy"><figcaption>Новый год</figcaption></figure>
+      <figure class="rv-in"><img src="img/pink.jpg" alt="Мила с микрофоном" loading="lazy"><figcaption>За работой</figcaption></figure>
+      <figure class="rv-in"><img src="img/dance.jpg" alt="Танцы гостей" loading="lazy"><figcaption>Танцпол</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="price" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head rv-in"><h2>Стоимость</h2><div class="rule"></div></div>
+    <div class="price">
+      <div class="big rv-in">от 5 000 ₽<small>за час · минимум 2 часа</small></div>
+      <div class="plist rv-in">
+        <div><i>01</i>Свадьба — от 5 000 ₽/ч</div>
+        <div><i>02</i>Корпоратив — от 5 000 ₽/ч</div>
+        <div><i>03</i>Юбилей — от 5 000 ₽/ч</div>
+        <div><i>04</i>Выпускной — от 5 000 ₽/ч</div>
+        <div><i>✦</i>Своя музыкальная аппаратура</div>
+        <div><i>✦</i>Договор с юрлицами и ИП</div>
+        <div><i>✦</i>Срочные заказы — да</div>
+        <div><i>✦</i>Бронь даты по предоплате</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cgrid">
+      <div class="rv-in">
+        <h2>Давайте<br>сделаем<br><span class="red">ваш вечер</span></h2>
+        <p class="sub">Напишите дату, формат и количество гостей — отвечу в течение дня и предложу идеи под ваше событие.</p>
+        <a class="btn btn-red" href="https://t.me/Mi1ania" target="_blank" rel="noopener">Написать в Telegram →</a>
+      </div>
+      <div class="clist rv-in">
+        <a href="tel:+79227291093"><span class="ci">✆</span><div><b>+7 922 729-10-93</b><span>Позвонить</span></div><span class="go">→</span></a>
+        <a href="https://t.me/Mi1ania" target="_blank" rel="noopener"><span class="ci">✈</span><div><b>@Mi1ania</b><span>Telegram</span></div><span class="go">→</span></a>
+        <a href="https://www.instagram.com/mila.event.mskk/" target="_blank" rel="noopener"><span class="ci">◎</span><div><b>@mila.event.mskk</b><span>Instagram</span></div><span class="go">→</span></a>
+        <a href="https://t.me/+869mr9oJqzw2Yjcy" target="_blank" rel="noopener"><span class="ci">☕</span><div><b>Будни ведущей</b><span>Мой Telegram-канал</span></div><span class="go">→</span></a>
+        <a href="https://www.avito.ru/moskva/predlozheniya_uslug/veduschaya_tamada_dj_na_svadbu_korporativ_yubiley_8242719152" target="_blank" rel="noopener"><span class="ci">★</span><div><b>Отзывы 5.0</b><span>Авито</span></div><span class="go">→</span></a>
+      </div>
+    </div>
+    <footer><span>© 2026 Мила Загороднева</span><span>Ведущая мероприятий · Москва</span></footer>
+  </div>
+  <div class="ghost" aria-hidden="true">MILA</div>
+</section>
+
+<script>
+// header bg
+const bar=document.getElementById('top');
+addEventListener('scroll',()=>bar.classList.toggle('solid',scrollY>40),{passive:true});
+// stage spotlight follows cursor
+const hero=document.getElementById('hero');
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--x',(e.clientX-r.left)+'px');hero.style.setProperty('--y',(e.clientY-r.top)+'px')});
+// parallax mega word
+const mega=document.querySelector('.mega');
+addEventListener('scroll',()=>{if(scrollY<innerHeight)mega.style.transform=`translateX(-50%) translateY(${scrollY*.35}px)`},{passive:true});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv-in').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+// counters
+document.querySelectorAll('[data-count]').forEach(el=>{
+  const end=+el.dataset.count,suf=el.dataset.suf||'';let t0;
+  const run=t=>{t0??=t;const p=Math.min((t-t0)/1600,1),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v+suf;if(p<1)requestAnimationFrame(run)};
+  el.textContent='0'+suf;setTimeout(()=>requestAnimationFrame(run),400);
+});
+</script>
+</body>
+</html>
