@@ -104,14 +104,14 @@ section{padding:110px 0}
 
 /* why */
 .why{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border:1px solid var(--line)}
-.why > div{padding:40px 34px;border-right:1px solid var(--line);position:relative;overflow:hidden}
+.why > div{padding:52px 40px;border-right:1px solid var(--line);position:relative;overflow:hidden}
 .why > div:last-child{border-right:0}
 .why .ic{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);margin-bottom:26px;font-size:20px}
 .why h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:22px;margin-bottom:10px}
-.why p{color:var(--mute);font-size:15px}
+.why p{color:var(--mute);font-size:15px;max-width:260px}
 .why > div::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red);transition:width .5s}
 .why > div:hover::after{width:100%}
-.origin{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center;margin-top:90px}
+.origin{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:center;margin-top:120px}
 .origin .frame{position:relative}
 .origin .frame img{border-radius:4px;aspect-ratio:1/1;object-fit:cover;width:100%}
 .origin .frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--red);border-radius:4px;z-index:-1}
@@ -127,7 +127,7 @@ section{padding:110px 0}
 .case.hot{background:linear-gradient(160deg,#2a0507,#140405);border-color:#5a0b0f}
 .case .lbl{font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.14em;color:var(--red);margin-bottom:8px}
 .case h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;margin-bottom:22px}
-.row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 0;border-top:1px solid #262626;font-size:15px}
+.row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:16px 0;border-top:1px solid #262626;font-size:15px}
 .row b{font-family:var(--label);font-weight:500;text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute);padding-top:3px}
 .case .time{position:absolute;top:30px;right:30px;font-family:var(--label);font-size:13px;letter-spacing:.1em;color:#fff;background:var(--red);padding:5px 10px;border-radius:3px}
 
@@ -181,6 +181,15 @@ section{padding:110px 0}
 .cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
 .contact h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(44px,6vw,84px);line-height:.95}
 .contact .sub{color:var(--mute);margin:20px 0 30px;max-width:420px}
+.req{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;max-width:520px}
+.req label{display:flex;flex-direction:column;gap:8px}
+.req label span{font-family:var(--label);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.req input,.req select{width:100%;height:52px;padding:0 14px;background:var(--bg2);border:1px solid #333;border-radius:10px;color:var(--text);font:500 15px var(--body);color-scheme:dark;appearance:none;-webkit-appearance:none;transition:border-color .2s}
+.req select{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 18px) 23px,calc(100% - 13px) 23px;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px}
+.req input:focus,.req select:focus{outline:none;border-color:var(--red)}
+.req .bad{border-color:var(--red)}
+.req .btn{grid-column:1/-1;margin-top:8px;border:0;cursor:pointer}
+.req-note{grid-column:1/-1;font-size:13px;color:var(--mute)}
 .clist a{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);transition:.25s}
 .clist a:first-child{border-top:1px solid var(--line)}
 .clist .ci{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red)}
@@ -266,6 +275,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   .ticker span{font-size:24px}
   .clist b{font-size:15px}
   .contact h2{font-size:16vw}
+  .req{grid-template-columns:1fr 1fr}.req label:first-child{grid-column:1/-1}
   footer{flex-direction:column;gap:6px;padding-top:40px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv-in{opacity:1;transform:none}}
@@ -300,7 +310,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
       <div class="role">Ведущая свадеб,<br>корпоративов и юбилеев</div>
       <p class="lead">Голос вашего события. Энергия, управление, результат. Проведу мероприятие, которое запомнится надолго.</p>
       <div class="btns">
-        <a class="btn btn-red" href="https://t.me/Mi1ania" target="_blank" rel="noopener">Забронировать дату →</a>
+        <a class="btn btn-red" href="#contact">Забронировать дату →</a>
         <a class="btn btn-ghost" href="#gallery">Смотреть фото</a>
       </div>
     </div>
@@ -343,9 +353,9 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   <div class="wrap">
     <div class="head rv-in"><h2>Почему выбирают меня</h2><div class="rule"></div></div>
     <div class="why rv-in">
-      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><h3>Экономлю ваше время</h3><p>Точно знаю, какая информация нужна организатору до и во время шоу. Вам не придётся объяснять очевидное.</p></div>
-      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg></div><h3>Я предсказуема</h3><p>Знаю все «боли» организатора и работаю на опережение. Никаких неожиданных запросов со сцены — только проактивная помощь.</p></div>
-      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Я — ваша опора</h3><p>Чётко держу тайминг и внимание зала, будь то друзья жениха или совет директоров. Цели вечера — достигнуты.</p></div>
+      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><h3>Экономлю ваше время</h3><p>Знаю, что нужно организатору. Объяснять очевидное не придётся.</p></div>
+      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg></div><h3>Без сюрпризов</h3><p>Работаю на опережение. Никаких внезапных просьб со сцены.</p></div>
+      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Держу зал</h3><p>Тайминг и внимание гостей — от друзей жениха до совета директоров.</p></div>
     </div>
 
     <div class="origin">
@@ -353,8 +363,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
       <div class="rv-in">
         <div class="caps red small" style="margin-bottom:12px">Моя суперсила</div>
         <h3>Я была организатором. Поэтому вижу картину целиком</h3>
-        <p>3 года я организовывала и вела мероприятия в крупной IT-компании: ежемесячные онлайн-встречи, годовые награждения, квизы, «Открытые микрофоны».</p>
-        <p>Опыт организатора — главное преимущество работы со мной: я думаю как организатор и отвечаю за результат, а не просто читаю сценарий.</p>
+        <p>3 года организовывала и вела мероприятия в крупной IT-компании. Поэтому думаю как организатор и отвечаю за результат, а не просто читаю сценарий.</p>
         <div class="tags"><span class="tag">Своя аппаратура</span><span class="tag">Работаю с юрлицами и ИП</span><span class="tag">Срочные заказы</span><span class="tag">До 300+ гостей</span></div>
       </div>
     </div>
@@ -370,18 +379,16 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
         <span class="time">10 минут до старта</span>
         <div class="lbl">Кейс 01</div>
         <h3>Подстава подрядчика</h3>
-        <div class="row"><b>Событие</b><span>Годовое награждение сотрудников. Гости — руководство и коллеги из регионов.</span></div>
-        <div class="row"><b>Кризис</b><span>За 10 минут до начала ведущий отменил выступление. Перенос невозможен.</span></div>
-        <div class="row"><b>Решение</b><span>Взяла роль ведущей на себя. За 10 минут освоила сценарий, тайминг и презентацию.</span></div>
-        <div class="row"><b>Итог</b><span>Награждение прошло в запланированном режиме — без задержек и оговорок.</span></div>
+        <div class="row"><b>Ситуация</b><span>Годовое награждение. За 10 минут до старта ведущий отменил выступление.</span></div>
+        <div class="row"><b>Решение</b><span>Взяла микрофон и за 10 минут освоила сценарий.</span></div>
+        <div class="row"><b>Итог</b><span>Всё прошло по таймингу, без оговорок.</span></div>
       </article>
       <article class="case hot rv-in">
         <div class="lbl">Кейс 02</div>
         <h3>Сложная аудитория</h3>
-        <div class="row"><b>План</b><span>Энергичный сценарий для активной аудитории.</span></div>
-        <div class="row"><b>Реальность</b><span>Скованные и уставшие гости. Шаблон только ухудшил бы ситуацию.</span></div>
-        <div class="row"><b>Действия</b><span>Отказалась от шаблона, включила «План Б» с заготовленными инструментами, сместила фокус с «веселья» на комфортное общение.</span></div>
-        <div class="row"><b>Итог</b><span>Атмосфера безопасного общения — и зал раскрылся.</span></div>
+        <div class="row"><b>Ситуация</b><span>Гости скованные и уставшие — энергичный сценарий не зайдёт.</span></div>
+        <div class="row"><b>Решение</b><span>Включила план Б: вместо конкурсов — комфортное общение.</span></div>
+        <div class="row"><b>Итог</b><span>Зал раскрылся.</span></div>
       </article>
     </div>
   </div>
@@ -470,8 +477,17 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
     <div class="cgrid">
       <div class="rv-in">
         <h2>Давайте<br>сделаем<br><span class="red">ваш вечер</span></h2>
-        <p class="sub">Напишите дату, формат и количество гостей — отвечу в течение дня и предложу идеи под ваше событие.</p>
-        <a class="btn btn-red" href="https://t.me/Mi1ania" target="_blank" rel="noopener">Написать в Telegram →</a>
+        <p class="sub">Заполните три поля — отвечу в течение дня и предложу идеи под ваше событие.</p>
+        <form class="req" id="req" novalidate>
+          <label><span>Дата</span><input type="date" name="date" required></label>
+          <label><span>Формат</span><select name="format" required>
+            <option value="" disabled selected>Выберите</option>
+            <option>Свадьба</option><option>Корпоратив</option><option>Юбилей</option><option>День рождения</option><option>Новый год</option><option>Выпускной</option><option>Другое</option>
+          </select></label>
+          <label><span>Гостей</span><input type="number" name="guests" min="1" max="2000" inputmode="numeric" placeholder="Например, 50"></label>
+          <button class="btn btn-red" type="submit">Отправить в Telegram →</button>
+          <p class="req-note" id="reqNote" hidden></p>
+        </form>
       </div>
       <div class="clist rv-in">
         <a href="tel:+79227291093"><span class="ci"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span><div><b>+7 922 729-10-93</b><span>Позвонить</span></div><span class="go">→</span></a>
@@ -505,6 +521,17 @@ document.querySelectorAll('[data-count]').forEach(el=>{
   const run=t=>{t0??=t;const p=Math.min((t-t0)/1600,1),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v+suf;if(p<1)requestAnimationFrame(run)};
   el.textContent='0'+suf;setTimeout(()=>requestAnimationFrame(run),400);
 });
+
+(function(){const f=document.getElementById('req');if(!f)return;const note=document.getElementById('reqNote');
+f.addEventListener('submit',e=>{e.preventDefault();const d=f.date,fm=f.format,g=f.guests;let ok=true;
+[d,fm].forEach(x=>{const b=!x.value;x.classList.toggle('bad',b);if(b)ok=false});
+if(!ok){note.hidden=false;note.textContent='Укажите дату и формат.';return}
+const date=new Date(d.value+'T12:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'});
+const msg='Здравствуйте, Мила! Хочу забронировать дату.\nДата: '+date+'\nФормат: '+fm.value+(g.value?'\nГостей: '+g.value:'');
+try{navigator.clipboard&&navigator.clipboard.writeText(msg)}catch(_){}
+window.open('https://t.me/Mi1ania?text='+encodeURIComponent(msg),'_blank','noopener');
+note.hidden=false;note.textContent='Открываю Telegram. Текст заявки уже в поле сообщения — если нет, он скопирован: просто вставьте его в чат.';});
+f.addEventListener('input',e=>e.target.classList.remove('bad'));})();
 </script>
 </body>
 </html>
