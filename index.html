@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-cut.webp">
+<link rel="preload" as="image" href="img/hero-mic.webp">
 <style>
 :root{
   --bg:#0b0b0b; --bg2:#121212; --line:#2a1414; --red:#e3121b; --red2:#9e0d13;
@@ -153,6 +153,9 @@ section{padding:110px 0}
 .rv p{font-size:15px;color:#d9d3cc}
 .rv .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute)}
 .rv .heart{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-size:15px;flex:0 0 34px}
+.rv .src{display:inline-flex;align-self:flex-start;gap:6px;align-items:center;font-family:var(--label);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 9px;border-radius:3px}
+.rv .src.profi{background:#2b2b2b;border:1px solid #444}
+.rv .stars{color:var(--red);letter-spacing:2px;font-size:14px}
 .badge{display:inline-flex;align-items:center;gap:10px;border:1px solid #333;border-radius:40px;padding:8px 16px;font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute)}
 .badge b{color:var(--text);font-size:15px}
 
@@ -218,7 +221,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   .origin,.cases,.pq,.price,.cgrid{grid-template-columns:1fr}
   .origin{gap:40px;margin-top:60px}
   .origin .frame::before{inset:10px -8px -10px 8px}
-  .reviews{grid-template-columns:repeat(6,minmax(280px,82vw));overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -28px;padding:0 28px 10px;scrollbar-width:none}
+  .reviews{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(280px,82vw);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -28px;padding:0 28px 10px;scrollbar-width:none}
   .reviews::-webkit-scrollbar{display:none}
   .rv{scroll-snap-align:start}
   .head{flex-wrap:wrap;gap:12px;margin-bottom:30px}
@@ -285,7 +288,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
 <section class="hero" id="hero" style="padding-bottom:0">
   <div class="mega" aria-hidden="true">ВЕДУЩАЯ</div>
   <div class="spot"></div>
-  <div class="hero-photo"><img src="img/hero-cut.webp" alt="Мила Загороднева — ведущая мероприятий, с микрофоном" fetchpriority="high"></div>
+  <div class="hero-photo"><img src="img/hero-mic.webp" alt="Мила Загороднева — ведущая мероприятий, с микрофоном" fetchpriority="high"></div>
   <div class="wrap hero-grid">
     <div class="hero-left">
       <div class="hello">Привет, я</div>
@@ -405,8 +408,11 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
 <!-- REVIEWS -->
 <section id="reviews">
   <div class="wrap">
-    <div class="head rv-in"><h2>Мне доверяют</h2><div class="rule"></div><span class="badge"><b>5.0</b> ★★★★★ на Авито</span></div>
+    <div class="head rv-in"><h2>Мне доверяют</h2><div class="rule"></div><span class="badge"><b>5.0</b> ★★★★★ на Авито и Профи.ру</span></div>
     <div class="reviews">
+      <div class="rv rv-in"><span class="src">Авито · корпоратив</span><p>«Мила — наш главный спаситель и душа мероприятия! Искали ведущую на корпоратив (40 человек), где половина гостей даже не знали друг друга. Мила создала невероятно тёплый, душевный и при этом драйвовый вечер! На площадке возникли форс-мажоры с таймингом и персоналом, но Мила взяла всё под контроль. Никаких заезженных конкурсов, всё современно, легко и с искренним юмором».</p><div class="who"><span class="heart">❤</span>Михаил · <span class="stars">★★★★★</span></div></div>
+      <div class="rv rv-in"><span class="src profi">Профи.ру · свадьба</span><p>«Милания — талантливейшая девушка с искромётным юмором, выделяется исполнительностью и харизмой! Мы даже не заметили проблем с лофтом — Мила находила выход из ситуации. Много конкурсов на сближение: разновозрастные ребята (и родители, и друзья!) общались весь вечер. Креативные призы: „чеснокогусь“, плюшевый огурец, микрофон со стразами 😂»</p><div class="who"><span class="heart">❤</span>Виктория · <span class="stars">★★★★★</span></div></div>
+      <div class="rv rv-in"><span class="src">Авито · свадьба</span><p>«Милания просто замечательно провела нашу свадьбу! Очень активная и уверенная ведущая. Всего было в меру: и конкурсы, и спокойные перерывы, и трогательные моменты. Очень рада, что она смогла взять нашу свадьбу в последний момент, оперативно подготовила программу и помогла на площадке».</p><div class="who"><span class="heart">❤</span>Валентина · <span class="stars">★★★★★</span></div></div>
       <div class="rv rv-in"><p>«Очень драйвовая — и это „заразительно“ для команды. Берёт на себя ответственность и разруливает в моменте любые вопросы. Комфортный и надёжный партнёр».</p><div class="who"><span class="heart">❤</span>Руководитель управления</div></div>
       <div class="rv rv-in"><p>«Быстро реагирует на запросы и всегда готова помочь, часто предлагает свежие идеи. В работе сохраняет позитивный настрой и доброжелательное отношение».</p><div class="who"><span class="heart">❤</span>Руководитель направления</div></div>
       <div class="rv rv-in"><p>«Всегда отзывчива, вовлечена и заинтересована в решении вопроса. Чувствуется, что ты находишься в том месте, где получаешь кайф от работы».</p><div class="who"><span class="heart">❤</span>Руководитель сектора</div></div>
