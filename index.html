@@ -9,7 +9,7 @@
 <meta property="og:description" content="Проведу мероприятие, которое запомнится надолго Свадьбы, корпоративы, юбилеи. Москва.">
 <meta property="og:image" content="img/hero.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#0c0a0a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e3121b'/><text x='50' y='72' font-size='62' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' fill='white'>M</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,8 +17,8 @@
 <link rel="preload" as="image" href="img/hero-mic.webp">
 <style>
 :root{
-  --bg:#0b0b0b; --bg2:#121212; --line:#2a1414; --red:#e3121b; --red2:#9e0d13;
-  --text:#f3efe9; --mute:#a59f98;
+  --bg:#0c0a0a; --bg2:#121212; --line:#2a1a1c; --red:#b3243f; --red2:#7c192b;
+  --gold:#c9a66b; --text:#efe5d6; --mute:#a89c8c;
   --display:'Sofia Sans Extra Condensed','Arial Narrow',Impact,sans-serif; --body:'Inter',system-ui,sans-serif; --label:'Inter',system-ui,sans-serif; --script:'Great Vibes',cursive;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -41,17 +41,17 @@ a{color:inherit;text-decoration:none}
 .top nav a:hover{color:var(--text)}
 .top .live{display:flex;align-items:center;gap:8px;font-family:var(--label);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 .top .live .short{display:none}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(227,18,27,.7);animation:pulse 1.6s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(227,18,27,0)}100%{box-shadow:0 0 0 0 rgba(227,18,27,0)}}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(179,36,63,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(179,36,63,0)}100%{box-shadow:0 0 0 0 rgba(179,36,63,0)}}
 
 /* hero */
 .hero{position:relative;min-height:100vh;padding-top:64px;overflow:hidden;isolation:isolate;
-  background:radial-gradient(120% 80% at 50% 0%,#2a0507 0%,#0b0b0b 60%)}
+  background:radial-gradient(120% 80% at 50% 0%,#21060b 0%,#0c0a0a 60%)}
 .spot{position:absolute;inset:0;z-index:3;pointer-events:none;
   background:radial-gradient(380px circle at var(--x,60%) var(--y,35%),rgba(255,235,210,.10),transparent 60%)}
 .mega{position:absolute;left:50%;top:76px;transform:translateX(-50%);z-index:0;white-space:nowrap;
   font-family:var(--display);font-weight:900;font-size:min(29vw,50vh);line-height:.78;letter-spacing:.005em;
-  color:#c8111a;background:linear-gradient(180deg,#ef1b24 0%,#b00e16 70%,#7c0a10 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;user-select:none}
+  color:#9d1f37;background:linear-gradient(180deg,#bc2542 0%,#8a1b30 70%,#611322 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;user-select:none}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(11,11,11,.85) 70%,var(--bg))}
 .hero-photo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(88vh,900px);z-index:1;pointer-events:none}
 .hero-photo img{height:100%;width:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
@@ -64,7 +64,7 @@ a{color:inherit;text-decoration:none}
 .btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;line-height:1.1;white-space:nowrap;padding:14px 22px;border-radius:40px;font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:14px;transition:.25s}
 .btn-red{background:var(--red);color:#fff}
-.btn-red:hover{background:#ff2630;transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(227,18,27,.6)}
+.btn-red:hover{background:#c92846;transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(179,36,63,.6)}
 .btn-ghost{border:1px solid #3a3a3a}
 .btn-ghost:hover{border-color:var(--red);color:var(--red)}
 .hero-right{grid-column:3;padding-bottom:11vh;display:flex;flex-direction:column;gap:0}
@@ -76,7 +76,7 @@ a{color:inherit;text-decoration:none}
 .stat span{font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute);line-height:1.35}
 
 /* ticker */
-.ticker{background:var(--red);color:#fff;overflow:hidden;border-block:1px solid #ff3b42;transform:rotate(-1.2deg);margin:-14px -20px 0;position:relative;z-index:5}
+.ticker{background:var(--red);color:#fff;overflow:hidden;border-block:1px solid #c92846;transform:rotate(-1.2deg);margin:-14px -20px 0;position:relative;z-index:5}
 .ticker-track{display:flex;width:max-content;animation:tick 28s linear infinite}
 .ticker span{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:32px;letter-spacing:.03em;padding:10px 0;white-space:nowrap}
 .ticker i{font-style:normal;margin:0 26px;opacity:.75}
@@ -124,7 +124,7 @@ section{padding:110px 0}
 .cases-sec{background:linear-gradient(180deg,var(--bg),#100607 50%,var(--bg))}
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .case{border:1px solid #2b2b2b;border-radius:6px;padding:36px;background:var(--bg2);position:relative}
-.case.hot{background:linear-gradient(160deg,#2a0507,#140405);border-color:#5a0b0f}
+.case.hot{background:linear-gradient(160deg,#21060b,#140405);border-color:#460e18}
 .case .lbl{font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.14em;color:var(--red);margin-bottom:8px}
 .case h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;margin-bottom:22px}
 .row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:16px 0;border-top:1px solid #262626;font-size:15px}
@@ -141,8 +141,8 @@ section{padding:110px 0}
 .step .circ{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);position:relative;background:var(--bg)}
 .step h4{font-family:var(--label);font-weight:500;text-transform:uppercase;color:var(--red);font-size:16px;letter-spacing:.06em;margin-top:6px}
 .step p{color:var(--mute);font-size:14px;margin-top:2px}
-.quote{background:linear-gradient(150deg,var(--red2),#5c070b);padding:50px 40px;display:flex;flex-direction:column;position:relative;overflow:hidden}
-.quote .q{font-family:var(--display);font-size:110px;line-height:.7;color:#ff5b61;height:60px}
+.quote{background:linear-gradient(150deg,var(--red2),#480e19);padding:50px 40px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.quote .q{font-family:var(--display);font-size:110px;line-height:.7;color:#c92846;height:60px}
 .quote blockquote{font-size:24px;line-height:1.35;font-weight:500;margin:26px 0}
 .quote .sign{font-family:var(--script);font-size:52px;transform:rotate(-6deg);transform-origin:left;margin-top:auto}
 .quote .sign small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;transform:rotate(6deg);opacity:.8;margin-top:12px}
@@ -255,7 +255,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   .role{font-size:22px}
   .btns{flex-direction:column;gap:10px}
   .btn{width:100%;min-height:54px;padding:0 20px;font-size:13px;letter-spacing:.1em;font-weight:600}
-  .top .live{padding:8px 14px;border:1px solid rgba(227,18,27,.6);border-radius:30px;white-space:nowrap}
+  .top .live{padding:8px 14px;border:1px solid rgba(179,36,63,.6);border-radius:30px;white-space:nowrap}
   .stat b{font-size:38px}
   .events,.reviews{margin:0 -18px;padding:0 18px 10px}
   .gal{columns:2;column-gap:8px}
@@ -279,6 +279,11 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   footer{flex-direction:column;gap:6px;padding-top:40px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv-in{opacity:1;transform:none}}
+
+/* gold accents */
+.red,.role,.stat b,.ev .num,.why .ic,.case .lbl,.step .n,.step .circ,.step h4,.rv .heart,.rv .stars,.plist i,.clist .ci,.hello{color:var(--gold)!important}
+.why .ic,.step .circ,.rv .heart,.clist .ci,.top .live{border-color:var(--gold)!important}
+.dot{background:var(--gold)!important}
 </style>
 </head>
 <body>
