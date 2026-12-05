@@ -6,7 +6,7 @@
 <title>Мила Загороднева — ведущая мероприятий в Москве</title>
 <meta name="description" content="Ведущая свадеб, корпоративов, юбилеев и дней рождения в Москве. 3 года опыта, 40+ мероприятий, 5000+ гостей. Мила Загороднева.">
 <meta property="og:title" content="Мила Загороднева — ведущая мероприятий">
-<meta property="og:description" content="Проведу мероприятие, которое запомнится надолго ❤️ Свадьбы, корпоративы, юбилеи. Москва.">
+<meta property="og:description" content="Проведу мероприятие, которое запомнится надолго Свадьбы, корпоративы, юбилеи. Москва.">
 <meta property="og:image" content="img/hero.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b0b0b">
@@ -69,6 +69,7 @@ a{color:inherit;text-decoration:none}
 .btn-ghost:hover{border-color:var(--red);color:var(--red)}
 .hero-right{grid-column:3;padding-bottom:11vh;display:flex;flex-direction:column;gap:0}
 .claim{display:flex;gap:14px;align-items:center;margin-bottom:auto;padding-top:28vh;font-size:14px;color:var(--mute)}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;display:block}
 .claim .star{flex:0 0 46px;height:46px;border:1px solid #3a3a3a;border-radius:50%;display:grid;place-items:center;color:var(--text)}
 .stat{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
 .stat b{font-family:var(--display);font-weight:800;color:var(--red);font-size:42px;line-height:1;min-width:110px}
@@ -137,7 +138,7 @@ section{padding:110px 0}
 .step{display:grid;grid-template-columns:46px 52px 1fr;gap:16px;align-items:start;position:relative;padding-bottom:26px}
 .step:not(:last-child)::before{content:"";position:absolute;left:88px;top:52px;bottom:0;width:1px;background:var(--red2)}
 .step .n{font-family:var(--display);font-weight:700;color:var(--red);font-size:26px;line-height:52px}
-.step .circ{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;font-size:20px;position:relative;background:var(--bg)}
+.step .circ{width:52px;height:52px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);position:relative;background:var(--bg)}
 .step h4{font-family:var(--label);font-weight:500;text-transform:uppercase;color:var(--red);font-size:16px;letter-spacing:.06em;margin-top:6px}
 .step p{color:var(--mute);font-size:14px;margin-top:2px}
 .quote{background:linear-gradient(150deg,var(--red2),#5c070b);padding:50px 40px;display:flex;flex-direction:column;position:relative;overflow:hidden}
@@ -145,7 +146,7 @@ section{padding:110px 0}
 .quote blockquote{font-size:24px;line-height:1.35;font-weight:500;margin:26px 0}
 .quote .sign{font-family:var(--script);font-size:52px;transform:rotate(-6deg);transform-origin:left;margin-top:auto}
 .quote .sign small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;transform:rotate(6deg);opacity:.8;margin-top:12px}
-.quote .bgmic{position:absolute;right:-60px;bottom:-40px;font-size:260px;opacity:.07;transform:rotate(-20deg)}
+.quote .bgmic{position:absolute;right:-40px;bottom:-30px;opacity:.12;transform:rotate(-20deg);color:#fff}.quote .bgmic .ico{width:240px;height:240px;stroke-width:.6}
 
 /* reviews */
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -153,7 +154,7 @@ section{padding:110px 0}
 .rv:hover{border-color:var(--red2);transform:translateY(-4px)}
 .rv p{font-size:15px;color:#d9d3cc}
 .rv .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-family:var(--label);text-transform:uppercase;font-size:12px;letter-spacing:.1em;color:var(--mute)}
-.rv .heart{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-size:15px;flex:0 0 34px}
+.rv .heart{width:34px;height:34px;border-radius:50%;border:1px solid var(--red);display:grid;place-items:center;color:var(--red);flex:0 0 34px}.rv .heart .ico{width:15px;height:15px;stroke-width:1.5}
 .rv .src{display:inline-flex;align-self:flex-start;gap:6px;align-items:center;font-family:var(--label);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 9px;border-radius:3px}
 .rv .src.profi{background:#2b2b2b;border:1px solid #444}
 .rv .stars{color:var(--red);letter-spacing:2px;font-size:14px}
@@ -258,7 +259,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   .case .time{position:static;display:inline-block;margin-bottom:12px}
   .process,.quote{padding:30px 20px}
   .step{grid-template-columns:34px 44px 1fr;gap:12px}
-  .step .circ{width:44px;height:44px;font-size:17px}
+  .step .circ{width:44px;height:44px}.step .circ .ico,.clist .ci .ico{width:19px;height:19px}
   .step .n{line-height:44px}
   .step:not(:last-child)::before{left:68px;top:44px}
   .why > div{padding:30px 22px}
@@ -271,6 +272,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21s7-3.2 7-9V5.5L12 3 5 5.5V12c0 5.8 7 9 7 9z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L3 21z"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7.4 18.6 3 20l1.4-4.4z"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><path d="M10 2h4M12 14l3-3"/><circle cx="12" cy="14" r="8"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></symbol><symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol><symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 11l18-5v12L3 14z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol></svg>
 
 <header class="top" id="top">
   <div class="wrap">
@@ -296,14 +298,14 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
       <div class="hello">Привет, я</div>
       <h1 class="name">Мила<br>Загороднева</h1>
       <div class="role">Ведущая свадеб,<br>корпоративов и юбилеев</div>
-      <p class="lead">Голос вашего события. Энергия, управление, результат. Проведу мероприятие, которое запомнится надолго&nbsp;❤️</p>
+      <p class="lead">Голос вашего события. Энергия, управление, результат. Проведу мероприятие, которое запомнится надолго.</p>
       <div class="btns">
         <a class="btn btn-red" href="https://t.me/Mi1ania" target="_blank" rel="noopener">Забронировать дату →</a>
         <a class="btn btn-ghost" href="#gallery">Смотреть фото</a>
       </div>
     </div>
     <div class="hero-right">
-      <div class="claim"><div class="star">✦</div><div>Бывший организатор.<br>Вижу ваш праздник<br>целиком — не только сцену.</div></div>
+      <div class="claim"><div class="star"><svg class="ico" aria-hidden="true"><use href="#i-spark"/></svg></div><div>Бывший организатор.<br>Вижу ваш праздник<br>целиком — не только сцену.</div></div>
       <div class="stat"><b data-count="3" data-suf="+">3+</b><span>года<br>в ивентах</span></div>
       <div class="stat"><b data-count="40" data-suf="+">40+</b><span>проведённых<br>мероприятий</span></div>
       <div class="stat"><b data-count="5000" data-suf="+">5000+</b><span>гостей<br>в общем охвате</span></div>
@@ -341,9 +343,9 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   <div class="wrap">
     <div class="head rv-in"><h2>Почему выбирают меня</h2><div class="rule"></div></div>
     <div class="why rv-in">
-      <div><div class="ic">◷</div><h3>Экономлю ваше время</h3><p>Точно знаю, какая информация нужна организатору до и во время шоу. Вам не придётся объяснять очевидное.</p></div>
-      <div><div class="ic">◈</div><h3>Я предсказуема</h3><p>Знаю все «боли» организатора и работаю на опережение. Никаких неожиданных запросов со сцены — только проактивная помощь.</p></div>
-      <div><div class="ic">✦</div><h3>Я — ваша опора</h3><p>Чётко держу тайминг и внимание зала, будь то друзья жениха или совет директоров. Цели вечера — достигнуты.</p></div>
+      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><h3>Экономлю ваше время</h3><p>Точно знаю, какая информация нужна организатору до и во время шоу. Вам не придётся объяснять очевидное.</p></div>
+      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg></div><h3>Я предсказуема</h3><p>Знаю все «боли» организатора и работаю на опережение. Никаких неожиданных запросов со сцены — только проактивная помощь.</p></div>
+      <div><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Я — ваша опора</h3><p>Чётко держу тайминг и внимание зала, будь то друзья жениха или совет директоров. Цели вечера — достигнуты.</p></div>
     </div>
 
     <div class="origin">
@@ -391,17 +393,17 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
     <div class="pq rv-in">
       <div class="process">
         <h2>Как мы работаем</h2>
-        <div class="step"><span class="n">01</span><span class="circ">☕</span><div><h4>Знакомство</h4><p>Созвон или встреча: формат, гости, настроение, ваши «нельзя».</p></div></div>
-        <div class="step"><span class="n">02</span><span class="circ">✎</span><div><h4>Сценарий</h4><p>Пишу программу под ваше событие, а не по шаблону.</p></div></div>
-        <div class="step"><span class="n">03</span><span class="circ">⏱</span><div><h4>Тайминг</h4><p>Сверяюсь с площадкой, фото, диджеем и кейтерингом.</p></div></div>
-        <div class="step"><span class="n">04</span><span class="circ">🎤</span><div><h4>Ваш вечер</h4><p>Веду, держу ритм, решаю форс-мажоры незаметно для гостей.</p></div></div>
-        <div class="step"><span class="n">05</span><span class="circ">❤</span><div><h4>После</h4><p>Вы получаете эмоции и воспоминания, а я — ваш отзыв.</p></div></div>
+        <div class="step"><span class="n">01</span><span class="circ"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h4>Знакомство</h4><p>Созвон или встреча: формат, гости, настроение, ваши «нельзя».</p></div></div>
+        <div class="step"><span class="n">02</span><span class="circ"><svg class="ico" aria-hidden="true"><use href="#i-pen"/></svg></span><div><h4>Сценарий</h4><p>Пишу программу под ваше событие, а не по шаблону.</p></div></div>
+        <div class="step"><span class="n">03</span><span class="circ"><svg class="ico" aria-hidden="true"><use href="#i-timer"/></svg></span><div><h4>Тайминг</h4><p>Сверяюсь с площадкой, фото, диджеем и кейтерингом.</p></div></div>
+        <div class="step"><span class="n">04</span><span class="circ"><svg class="ico" aria-hidden="true"><use href="#i-mic"/></svg></span><div><h4>Ваш вечер</h4><p>Веду, держу ритм, решаю форс-мажоры незаметно для гостей.</p></div></div>
+        <div class="step"><span class="n">05</span><span class="circ"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span><div><h4>После</h4><p>Вы получаете эмоции и воспоминания, а я — ваш отзыв.</p></div></div>
       </div>
       <div class="quote">
         <div class="q">“</div>
         <blockquote>Ведущая — это не только микрофон. Я чувствую зал, держу тайминг и отвечаю за то, чтобы ваш вечер сложился.</blockquote>
         <div class="sign">Мила<small>Давайте сделаем что-то незабываемое</small></div>
-        <div class="bgmic" aria-hidden="true">🎤</div>
+        <div class="bgmic" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-mic"/></svg></div>
       </div>
     </div>
   </div>
@@ -412,15 +414,15 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
   <div class="wrap">
     <div class="head rv-in"><h2>Мне доверяют</h2><div class="rule"></div><span class="badge"><b>5.0</b> ★★★★★ на Авито и Профи.ру</span></div>
     <div class="reviews">
-      <div class="rv rv-in"><span class="src">Авито · корпоратив</span><p>«Мила — наш главный спаситель и душа мероприятия! Искали ведущую на корпоратив (40 человек), где половина гостей даже не знали друг друга. Мила создала невероятно тёплый, душевный и при этом драйвовый вечер! На площадке возникли форс-мажоры с таймингом и персоналом, но Мила взяла всё под контроль. Никаких заезженных конкурсов, всё современно, легко и с искренним юмором».</p><div class="who"><span class="heart">❤</span>Михаил · <span class="stars">★★★★★</span></div></div>
-      <div class="rv rv-in"><span class="src profi">Профи.ру · свадьба</span><p>«Милания — талантливейшая девушка с искромётным юмором, выделяется исполнительностью и харизмой! Мы даже не заметили проблем с лофтом — Мила находила выход из ситуации. Много конкурсов на сближение: разновозрастные ребята (и родители, и друзья!) общались весь вечер. Креативные призы: „чеснокогусь“, плюшевый огурец, микрофон со стразами 😂»</p><div class="who"><span class="heart">❤</span>Виктория · <span class="stars">★★★★★</span></div></div>
-      <div class="rv rv-in"><span class="src">Авито · свадьба</span><p>«Милания просто замечательно провела нашу свадьбу! Очень активная и уверенная ведущая. Всего было в меру: и конкурсы, и спокойные перерывы, и трогательные моменты. Очень рада, что она смогла взять нашу свадьбу в последний момент, оперативно подготовила программу и помогла на площадке».</p><div class="who"><span class="heart">❤</span>Валентина · <span class="stars">★★★★★</span></div></div>
-      <div class="rv rv-in"><p>«Очень драйвовая — и это „заразительно“ для команды. Берёт на себя ответственность и разруливает в моменте любые вопросы. Комфортный и надёжный партнёр».</p><div class="who"><span class="heart">❤</span>Руководитель управления</div></div>
-      <div class="rv rv-in"><p>«Быстро реагирует на запросы и всегда готова помочь, часто предлагает свежие идеи. В работе сохраняет позитивный настрой и доброжелательное отношение».</p><div class="who"><span class="heart">❤</span>Руководитель направления</div></div>
-      <div class="rv rv-in"><p>«Всегда отзывчива, вовлечена и заинтересована в решении вопроса. Чувствуется, что ты находишься в том месте, где получаешь кайф от работы».</p><div class="who"><span class="heart">❤</span>Руководитель сектора</div></div>
-      <div class="rv rv-in"><p>«Спасибо тебе огромное ещё раз! Всё прошло замечательно, отзывы супер. Айтишники респектуют!»</p><div class="who"><span class="heart">❤</span>Руководитель разработки</div></div>
-      <div class="rv rv-in"><p>«Огромное спасибо за организацию интересных активностей для нашей команды в лофте! Это помогло нам сблизиться и зарядиться позитивной энергией».</p><div class="who"><span class="heart">❤</span>IT Teamlead</div></div>
-      <div class="rv rv-in"><p>«Умница! Круто подготовила квиз для бухгалтеров и была отличным ведущим!»</p><div class="who"><span class="heart">❤</span>Награждение от руководства</div></div>
+      <div class="rv rv-in"><span class="src">Авито · корпоратив</span><p>«Мила — наш главный спаситель и душа мероприятия! Искали ведущую на корпоратив (40 человек), где половина гостей даже не знали друг друга. Мила создала невероятно тёплый, душевный и при этом драйвовый вечер! На площадке возникли форс-мажоры с таймингом и персоналом, но Мила взяла всё под контроль. Никаких заезженных конкурсов, всё современно, легко и с искренним юмором».</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Михаил · <span class="stars">★★★★★</span></div></div>
+      <div class="rv rv-in"><span class="src profi">Профи.ру · свадьба</span><p>«Милания — талантливейшая девушка с искромётным юмором, выделяется исполнительностью и харизмой! Мы даже не заметили проблем с лофтом — Мила находила выход из ситуации. Много конкурсов на сближение: разновозрастные ребята (и родители, и друзья!) общались весь вечер. Креативные призы: „чеснокогусь“, плюшевый огурец, микрофон со стразами»</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Виктория · <span class="stars">★★★★★</span></div></div>
+      <div class="rv rv-in"><span class="src">Авито · свадьба</span><p>«Милания просто замечательно провела нашу свадьбу! Очень активная и уверенная ведущая. Всего было в меру: и конкурсы, и спокойные перерывы, и трогательные моменты. Очень рада, что она смогла взять нашу свадьбу в последний момент, оперативно подготовила программу и помогла на площадке».</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Валентина · <span class="stars">★★★★★</span></div></div>
+      <div class="rv rv-in"><p>«Очень драйвовая — и это „заразительно“ для команды. Берёт на себя ответственность и разруливает в моменте любые вопросы. Комфортный и надёжный партнёр».</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Руководитель управления</div></div>
+      <div class="rv rv-in"><p>«Быстро реагирует на запросы и всегда готова помочь, часто предлагает свежие идеи. В работе сохраняет позитивный настрой и доброжелательное отношение».</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Руководитель направления</div></div>
+      <div class="rv rv-in"><p>«Всегда отзывчива, вовлечена и заинтересована в решении вопроса. Чувствуется, что ты находишься в том месте, где получаешь кайф от работы».</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Руководитель сектора</div></div>
+      <div class="rv rv-in"><p>«Спасибо тебе огромное ещё раз! Всё прошло замечательно, отзывы супер. Айтишники респектуют!»</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Руководитель разработки</div></div>
+      <div class="rv rv-in"><p>«Огромное спасибо за организацию интересных активностей для нашей команды в лофте! Это помогло нам сблизиться и зарядиться позитивной энергией».</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>IT Teamlead</div></div>
+      <div class="rv rv-in"><p>«Умница! Круто подготовила квиз для бухгалтеров и была отличным ведущим!»</p><div class="who"><span class="heart"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>Награждение от руководства</div></div>
     </div>
   </div>
 </section>
@@ -472,11 +474,11 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:
         <a class="btn btn-red" href="https://t.me/Mi1ania" target="_blank" rel="noopener">Написать в Telegram →</a>
       </div>
       <div class="clist rv-in">
-        <a href="tel:+79227291093"><span class="ci">✆</span><div><b>+7 922 729-10-93</b><span>Позвонить</span></div><span class="go">→</span></a>
-        <a href="https://t.me/Mi1ania" target="_blank" rel="noopener"><span class="ci">✈</span><div><b>@Mi1ania</b><span>Telegram</span></div><span class="go">→</span></a>
-        <a href="https://www.instagram.com/mila.event.mskk/" target="_blank" rel="noopener"><span class="ci">◎</span><div><b>@mila.event.mskk</b><span>Instagram</span></div><span class="go">→</span></a>
-        <a href="https://t.me/+869mr9oJqzw2Yjcy" target="_blank" rel="noopener"><span class="ci">☕</span><div><b>Будни ведущей</b><span>Мой Telegram-канал</span></div><span class="go">→</span></a>
-        <a href="https://www.avito.ru/moskva/predlozheniya_uslug/veduschaya_tamada_dj_na_svadbu_korporativ_yubiley_8242719152" target="_blank" rel="noopener"><span class="ci">★</span><div><b>Отзывы 5.0</b><span>Авито</span></div><span class="go">→</span></a>
+        <a href="tel:+79227291093"><span class="ci"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span><div><b>+7 922 729-10-93</b><span>Позвонить</span></div><span class="go">→</span></a>
+        <a href="https://t.me/Mi1ania" target="_blank" rel="noopener"><span class="ci"><svg class="ico" aria-hidden="true"><use href="#i-send"/></svg></span><div><b>@Mi1ania</b><span>Telegram</span></div><span class="go">→</span></a>
+        <a href="https://www.instagram.com/mila.event.mskk/" target="_blank" rel="noopener"><span class="ci"><svg class="ico" aria-hidden="true"><use href="#i-insta"/></svg></span><div><b>@mila.event.mskk</b><span>Instagram</span></div><span class="go">→</span></a>
+        <a href="https://t.me/+869mr9oJqzw2Yjcy" target="_blank" rel="noopener"><span class="ci"><svg class="ico" aria-hidden="true"><use href="#i-mega"/></svg></span><div><b>Будни ведущей</b><span>Мой Telegram-канал</span></div><span class="go">→</span></a>
+        <a href="https://www.avito.ru/moskva/predlozheniya_uslug/veduschaya_tamada_dj_na_svadbu_korporativ_yubiley_8242719152" target="_blank" rel="noopener"><span class="ci"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><div><b>Отзывы 5.0</b><span>Авито</span></div><span class="go">→</span></a>
       </div>
     </div>
     <footer><span>© 2026 Мила Загороднева</span><span>Ведущая мероприятий · Москва</span></footer>
